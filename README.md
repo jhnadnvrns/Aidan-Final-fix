@@ -1,6 +1,7 @@
 print("==================================================")
-print("             PYTHON LEARNING HUB")
-print("              INTERACTIVE TUTORIAL")
+print("  Learn Python Through Interactive Lessons")
+print("                   And        ")
+print("                 Quizzes")
 print("==================================================")
 
 while True:
@@ -270,7 +271,7 @@ while True:
     elif choice == "0":
 
         print("\n==================================================")
-        print("       THANK YOU FOR USING PYTHON LEARNING HUB!")
+        print("       THANK YOU FOR USING Learn Python Through Interactive Lessons and Quizzes!")
         print("              KEEP LEARNING!")
         print("==================================================")
         break
